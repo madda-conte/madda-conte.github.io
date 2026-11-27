@@ -16,7 +16,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 ---
 
-I am an Assistant Professor of Practice at <a href='https://www.sdabocconi.it'>***SDA Bocconi***</a>.
+I am an Assistant Professor of Practice at <a href='https://www.sdabocconi.it'>***SDA Bocconi***</a> and a Research Fellow at the <a href='https://www.sdabocconi.it/en/faculty-research/research/pnrr-lab/'>PNRR Lab</a>.
 
 I am also an Affiliated Researcher at the <a href='https://www.ipp.eu'>***Institut des Politiques Publiques***</a> of the Paris School of Economics.
 
